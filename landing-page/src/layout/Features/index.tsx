@@ -1,5 +1,5 @@
 import Card from "../../components/Cards";
-import { CiCalendar } from "react-icons/ci";
+import { FaScissors } from "react-icons/fa6";
 import { TbVaccine } from "react-icons/tb";
 import { FaRegHeart } from "react-icons/fa6";
 import { IoChatbubblesOutline } from "react-icons/io5";
@@ -27,7 +27,7 @@ export default function Features() {
 
       <div className="grid grid-cols-3 mt-14 gap-6">
         <Card title="Agendamentos de consultas" description="Marque horários com clínicas parceiras em poucos toques e 
-          receba lembretes automáticos" icon={<CiCalendar size={32} color="#153229" />} fundo="bg-[#DCEFE4]" />
+          receba lembretes automáticos" icon={<FaScissors size={32} color="#153229" />} fundo="bg-[#DCEFE4]" />
 
         <Card title="Carteira de vacinação" description="Histórico completo de vacinas e vermífugos,
 com alerta antes de cada dose vencer." icon={<TbVaccine size={32} color="#C85A32" />} fundo="bg-[#FDF0EA]" />
