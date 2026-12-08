@@ -1,8 +1,8 @@
 import Card from "../../components/Cards";
 import { FaScissors } from "react-icons/fa6";
-import { TbVaccine } from "react-icons/tb";
-import { FaRegHeart } from "react-icons/fa6";
-import { IoChatbubblesOutline } from "react-icons/io5";
+import { PiHairDryer } from "react-icons/pi";
+import { LiaUsersSolid } from "react-icons/lia";
+import { BsChatSquareDots } from "react-icons/bs";
 import { SlClock } from "react-icons/sl";
 import { MdOutlineLocalGroceryStore } from "react-icons/md";
 
@@ -30,13 +30,13 @@ export default function Features() {
           receba lembretes automáticos" icon={<FaScissors size={32} color="#153229" />} fundo="bg-[#DCEFE4]" />
 
         <Card title="Carteira de vacinação" description="Histórico completo de vacinas e vermífugos,
-com alerta antes de cada dose vencer." icon={<TbVaccine size={32} color="#C85A32" />} fundo="bg-[#FDF0EA]" />
+com alerta antes de cada dose vencer." icon={<PiHairDryer size={32} color="#C85A32" />} fundo="bg-[#FDF0EA]" />
 
         <Card title="Histórico de saúde" description="Peso, exames e diagnósticos organizados
-por pet, prontos pra mostrar ao veterinário." icon={<FaRegHeart size={32} color="#C09A46" />} fundo="bg-[#FBF5E6]" />
+por pet, prontos pra mostrar ao veterinário." icon={<LiaUsersSolid size={32} color="#C09A46" />} fundo="bg-[#FBF5E6]" />
 
         <Card title="Chat com veterinários" description="Tire dúvidas rápidas por mensagem, sem
-precisar sair de casa nem esperar em fila." icon={<IoChatbubblesOutline size={32} color="#153229" />} fundo="bg-[#DCEFE4]" />
+precisar sair de casa nem esperar em fila." icon={<BsChatSquareDots size={32} color="#153229" />} fundo="bg-[#DCEFE4]" />
 
         <Card title="Lembretes inteligentes" description="Notificações de banho, remédio e retorno,
 ajustadas à rotina de cada pet." icon={<SlClock size={32} color="#C85A32" />} fundo="bg-[#FDF0EA]" />
