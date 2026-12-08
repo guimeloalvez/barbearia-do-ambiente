@@ -1,21 +1,21 @@
 import Card from "../../components/Cards";
-import { FaScissors } from "react-icons/fa6";
+import { RxScissors } from "react-icons/rx";
 import { PiHairDryer } from "react-icons/pi";
 import { LiaUsersSolid } from "react-icons/lia";
 import { BsChatSquareDots } from "react-icons/bs";
 import { SlClock } from "react-icons/sl";
-import { MdOutlineLocalGroceryStore } from "react-icons/md";
+import { CiAt } from "react-icons/ci";
 
 export default function Features() {
   return (
     <section className="px-20">
       <div className="flex flex-col items-center justify-center">
-        <div className="gap-2 bg-[#DCEFE4] P-2.5 rounded-full">
-          <p className="text-[#153229] text-sm font-bold">
+        <div className="gap-2 bg-[#b1a7a6] P-2.5 rounded-full">
+          <p className="text-[#111111] text-sm font-bold">
             Funcionalidades
           </p>
         </div>
-        <h2 className="mt-6 text-4xl max-w-150 text-center font-black text-[#153229]">
+        <h2 className="mt-6 text-4xl max-w-150 text-center font-black text-[#ba181b]">
           Tudo que o seu pet precisa, num só <span>lugar</span>
         </h2>
 
@@ -26,24 +26,24 @@ export default function Features() {
       </div>
 
       <div className="grid grid-cols-3 mt-14 gap-6">
-        <Card title="Agendamentos de consultas" description="Marque horários com clínicas parceiras em poucos toques e 
-          receba lembretes automáticos" icon={<FaScissors size={32} color="#153229" />} fundo="bg-[#DCEFE4]" />
+        <Card title="Agendamentos" description="Marque horários com clínicas parceiras em poucos toques e 
+          receba lembretes automáticos" icon={<RxScissors size={32} color="#ba181b" />} fundo="bg-[]" />
 
-        <Card title="Carteira de vacinação" description="Histórico completo de vacinas e vermífugos,
-com alerta antes de cada dose vencer." icon={<PiHairDryer size={32} color="#C85A32" />} fundo="bg-[#FDF0EA]" />
+        <Card title="Serviços" description="Histórico completo de vacinas e vermífugos,
+com alerta antes de cada dose vencer." icon={<PiHairDryer size={32} color="#ba181b" />} fundo="bg-[]" />
 
-        <Card title="Histórico de saúde" description="Peso, exames e diagnósticos organizados
-por pet, prontos pra mostrar ao veterinário." icon={<LiaUsersSolid size={32} color="#C09A46" />} fundo="bg-[#FBF5E6]" />
+        <Card title="Organização" description="Peso, exames e diagnósticos organizados
+por pet, prontos pra mostrar ao veterinário." icon={<LiaUsersSolid size={32} color="#ba181b" />} fundo="bg-[]" />
 
-        <Card title="Chat com veterinários" description="Tire dúvidas rápidas por mensagem, sem
-precisar sair de casa nem esperar em fila." icon={<BsChatSquareDots size={32} color="#153229" />} fundo="bg-[#DCEFE4]" />
+        <Card title="Chat com o barbeiro" description="Tire dúvidas rápidas por mensagem, sem
+precisar sair de casa nem esperar em fila." icon={<BsChatSquareDots size={32} color="#ba181b" />} fundo="bg-[]" />
 
         <Card title="Lembretes inteligentes" description="Notificações de banho, remédio e retorno,
-ajustadas à rotina de cada pet." icon={<SlClock size={32} color="#C85A32" />} fundo="bg-[#FDF0EA]" />
+ajustadas à rotina de cada pet." icon={<SlClock size={32} color="#ba181b" />} fundo="bg-[]" />
 
-        <Card title="Loja de produtos" description="Ração, medicamentos e acessórios
+        <Card title="Siga nas redes" description="Ração, medicamentos e acessórios
 recomendados, com entrega direto na sua
-casa." icon={<MdOutlineLocalGroceryStore size={32} color="#C09A46" />} fundo="bg-[#FBF5E6]" />
+casa." icon={<CiAt size={32} color="#ba181b" />} fundo="bg-[]" />
       </div>
     </section>
   );
