@@ -1,1 +1,16 @@
-@import "tailwindcss"
+@import "tailwindcss";
+
+@theme {
+  --shadow-brand: 0 6px 16px rgba(17, 17, 17, 0.18);
+
+  --color-dark: #101010;
+  --color-bg-primary: #f2f0ec;
+  --color-red-primary: #B3122B;
+  --color-gray-dark: #7d7d7d;
+  --color-gray-light: #ccc9c4;
+}
+
+:root {
+  background-color: var(--color-bg-primary);
+  scroll-behavior: smooth;
+}
