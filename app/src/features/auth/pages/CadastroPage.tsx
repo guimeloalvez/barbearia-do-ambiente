@@ -84,11 +84,12 @@ export default function CadastroPage() {
             <option value="" disabled>
               {carregandoCargos ? "Carregando cargos..." : "Selecione o cargo"}
             </option>
-            {cargos?.map((cargo) => (
-              <option key={cargo.id} value={cargo.id}>
-                {cargo.nome}
-              </option>
-            ))}
+            {Array.isArray(cargos) &&
+              cargos.map((cargo) => (
+                <option key={cargo.id} value={cargo.id}>
+                  {cargo.nome}
+                </option>
+              ))}
           </select>
         </div>
 
